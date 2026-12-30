@@ -8,7 +8,7 @@
 
 <p>
   <a href="https://syedali527.github.io/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LAUNCH_3D_WORKSTATION-syedali527.github.io-00ff88?style=for-the-badge&logo=visual-studio-code&logoColor=050807&labelColor=0a1411" alt="Live 3D Developer Workstation" />
+    <img src="https://img.shields.io/badge/LAUNCH_3D_WORKSTATION-syedali527.github.io-00ff88?style=for-the-badge&logo=three.js&logoColor=050807&labelColor=0a1411" alt="Live 3D Developer Workstation" />
   </a>
   <a href="https://github.com/syedali527?tab=repositories">
     <img src="https://img.shields.io/badge/SOURCE_REPOS-Browse_Code-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0a1411" alt="Repositories" />
@@ -58,7 +58,7 @@ const developer = {
 ![Next.js](https://img.shields.io/badge/Next.js-0a1411?style=flat-square&logo=next.js&logoColor=ffffff)
 ![Three.js](https://img.shields.io/badge/Three.js-0a1411?style=flat-square&logo=three.js&logoColor=00ff88)
 ![HTML5](https://img.shields.io/badge/HTML5-0a1411?style=flat-square&logo=html5&logoColor=f97316)
-![CSS3](https://img.shields.io/badge/CSS3-0a1411?style=flat-square&logo=css3&logoColor=38bdf8)
+![CSS3](https://img.shields.io/badge/CSS3-0a1411?style=flat-square&logo=css&logoColor=38bdf8)
 
 **Backend & Data** &nbsp;•&nbsp;
 ![Node.js](https://img.shields.io/badge/Node.js-0a1411?style=flat-square&logo=node.js&logoColor=00ff88)
@@ -71,7 +71,7 @@ const developer = {
 ![Git](https://img.shields.io/badge/Git-0a1411?style=flat-square&logo=git&logoColor=f97316)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0a1411?style=flat-square&logo=github-actions&logoColor=38bdf8)
 ![Docker](https://img.shields.io/badge/Docker-0a1411?style=flat-square&logo=docker&logoColor=38bdf8)
-![VS Code](https://img.shields.io/badge/VS_Code-0a1411?style=flat-square&logo=visual-studio-code&logoColor=38bdf8)
+![VS Code](https://img.shields.io/badge/VS_Code-0a1411?style=flat-square&logo=vscodium&logoColor=38bdf8)
 
 </div>
 
