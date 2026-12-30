@@ -22,7 +22,7 @@
   <g transform="translate(36 168)">
     <text x="0" y="10" class="mono" font-size="10.5" fill="#94a3b8" letter-spacing="1.4">LANGUAGE MIX</text>
     <g transform="translate(130 1)">
-      <rect x="0" y="0" width="500" height="10" rx="5" fill="#1e293b"/><rect x="0" y="0" width="175" height="10" rx="5" fill="#22d3ee"><animate attributeName="width" values="120;240;120" dur="5s" repeatCount="indefinite"/></rect><text x="0" y="30" class="mono" font-size="11.5" fill="#94a3b8">Building repositories — languages auto-update daily via GitHub Actions</text>
+      <rect x="0.0" y="0" width="250.0" height="10" rx="5" fill="#22d3ee"/><rect x="250.0" y="0" width="250.0" height="10" rx="5" fill="#8b5cf6"/><circle cx="5" cy="26" r="4" fill="#22d3ee"/><text x="15" y="30" class="mono" font-size="11.5" fill="#cbd5e1">JavaScript 50%</text><circle cx="131" cy="26" r="4" fill="#8b5cf6"/><text x="141" y="30" class="mono" font-size="11.5" fill="#cbd5e1">Python 50%</text>
     </g>
     <text x="1128" y="10" text-anchor="end" class="mono" font-size="10.5" fill="#34d399" letter-spacing="1.2">● AUTO-REFRESH ACTIVE</text>
   </g>
