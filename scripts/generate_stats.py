@@ -1,8 +1,4 @@
-"""Generate self-hosted GitHub stats SVG (assets/github-stats.svg) via GitHub REST API.
-
-Uses GITHUB_TOKEN when available (automatically provided in GitHub Actions).
-Falls back cleanly to public unauthenticated reads for public metrics.
-"""
+"""Generate self-hosted developer-mode htop/terminal GitHub stats SVG via GitHub REST API."""
 
 from __future__ import annotations
 
@@ -51,7 +47,7 @@ def main() -> None:
     top_langs = sorted(lang_counts.items(), key=lambda kv: (-kv[1], kv[0]))[:4]
     updated = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 
-    colors = ["#22d3ee", "#8b5cf6", "#34d399", "#60a5fa"]
+    colors = ["#00ff88", "#38bdf8", "#fbbf24", "#34d399"]
     if top_langs:
         total_l = sum(v for _, v in top_langs)
         bar_parts = []
@@ -59,76 +55,71 @@ def main() -> None:
         x_cur = 0.0
         total_w = 500.0
         for idx, (lang, cnt) in enumerate(top_langs):
-            w = max(8.0, (cnt / total_l) * total_w)
+            w = max(10.0, (cnt / total_l) * total_w)
             color = colors[idx % len(colors)]
             bar_parts.append(
-                f'<rect x="{x_cur:.1f}" y="0" width="{w:.1f}" height="10" rx="5" fill="{color}"/>'
+                f'<rect x="{x_cur:.1f}" y="0" width="{w:.1f}" height="10" rx="3" fill="{color}"/>'
             )
             lx = idx * 126
             pct = round((cnt / total_l) * 100)
             legend_parts.append(
-                f'<circle cx="{lx + 5}" cy="26" r="4" fill="{color}"/>'
-                f'<text x="{lx + 15}" y="30" class="mono" font-size="11.5" fill="#cbd5e1">{escape(lang)} {pct}%</text>'
+                f'<rect x="{lx}" y="22" width="8" height="8" rx="1" fill="{color}"/>'
+                f'<text x="{lx + 14}" y="30" class="mono" font-size="11.5" fill="#d1fae5">{escape(lang)} {pct}%</text>'
             )
             x_cur += w
         lang_section = "".join(bar_parts) + "".join(legend_parts)
     else:
         lang_section = (
-            '<rect x="0" y="0" width="500" height="10" rx="5" fill="#1e293b"/>'
-            '<rect x="0" y="0" width="175" height="10" rx="5" fill="#22d3ee">'
-            '<animate attributeName="width" values="120;240;120" dur="5s" repeatCount="indefinite"/>'
+            '<rect x="0" y="0" width="500" height="10" rx="3" fill="#13221c"/>'
+            '<rect x="0" y="0" width="160" height="10" rx="3" fill="#00ff88">'
+            '<animate attributeName="width" values="110;260;110" dur="5s" repeatCount="indefinite"/>'
             "</rect>"
             '<text x="0" y="30" class="mono" font-size="11.5" fill="#94a3b8">'
-            "Building repositories — languages auto-update daily via GitHub Actions"
+            "indexing repos — language mix auto-refreshes daily"
             "</text>"
         )
 
     cards = [
-        ("PUBLIC REPOS", str(public_repos), "#22d3ee"),
-        ("TOTAL STARS", str(total_stars), "#a78bfa"),
-        ("FOLLOWERS", str(followers), "#34d399"),
-        ("FOLLOWING", str(following), "#60a5fa"),
+        ("REPOS", str(public_repos), "#00ff88"),
+        ("STARS", str(total_stars), "#fbbf24"),
+        ("FOLLOWERS", str(followers), "#38bdf8"),
+        ("FOLLOWING", str(following), "#34d399"),
     ]
     card_svg = []
     for i, (label, val, accent) in enumerate(cards):
-        cx = 36 + i * 286
+        cx = 32 + i * 288
         card_svg.append(
-            f'<g transform="translate({cx} 62)">'
-            f'<rect width="268" height="84" rx="14" fill="#0d1528" fill-opacity="0.88" stroke="{accent}" stroke-opacity="0.35"/>'
-            f'<line x1="18" y1="0" x2="90" y2="0" stroke="{accent}" stroke-width="2" stroke-opacity="0.9"/>'
-            f'<text x="20" y="30" class="mono" font-size="10.5" fill="#94a3b8" letter-spacing="1.4">{label}</text>'
-            f'<text x="20" y="64" class="display" font-size="32" font-weight="700" fill="#f8fafc">{val}</text>'
-            f'<circle cx="242" cy="26" r="4" fill="{accent}" opacity="0.85"/>'
+            f'<g transform="translate({cx} 60)">'
+            f'<rect width="270" height="86" rx="10" fill="#0a1411" stroke="{accent}" stroke-opacity="0.38"/>'
+            f'<rect x="0" y="0" width="4" height="86" rx="2" fill="{accent}" opacity="0.85"/>'
+            f'<text x="20" y="28" class="mono" font-size="10.5" fill="#6ee7b7" letter-spacing="1.4">$ gh --{label.lower()}</text>'
+            f'<text x="20" y="65" class="mono" font-size="32" font-weight="700" fill="#f0fdf4">{val}</text>'
+            f'<text x="250" y="28" text-anchor="end" class="mono" font-size="10" fill="{accent}">[OK]</text>'
             f"</g>"
         )
 
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img" aria-label="Live GitHub metrics for {escape(USERNAME)}">
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 226" width="1200" height="226" role="img" aria-label="Developer telemetry stats for {escape(USERNAME)}">
   <defs>
     <linearGradient id="stbg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#060a14"/>
-      <stop offset="100%" stop-color="#0d0920"/>
-    </linearGradient>
-    <linearGradient id="stborder" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.48"/>
-      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0.48"/>
+      <stop offset="0%" stop-color="#050908"/>
+      <stop offset="100%" stop-color="#07110e"/>
     </linearGradient>
     <style>
       .mono {{ font-family: 'JetBrains Mono', ui-monospace, Menlo, Consolas, monospace; }}
-      .display {{ font-family: 'Space Grotesk', 'Segoe UI', -apple-system, sans-serif; }}
     </style>
   </defs>
-  <rect width="1200" height="226" rx="20" fill="url(#stbg)" stroke="url(#stborder)" stroke-width="1.4"/>
-  <text x="36" y="38" class="mono" font-size="11.5" fill="#22d3ee" letter-spacing="2">03 // LIVE GITHUB TELEMETRY</text>
-  <text x="1164" y="38" text-anchor="end" class="mono" font-size="10.5" fill="#64748b" letter-spacing="1.2">@{escape(USERNAME)} • SYNCED {updated}</text>
+  <rect width="1200" height="226" rx="16" fill="url(#stbg)" stroke="#00ff88" stroke-opacity="0.34" stroke-width="1.4"/>
+  <text x="32" y="36" class="mono" font-size="11.5" fill="#00ff88" letter-spacing="1.4">03_TELEMETRY.LOG // LIVE METRICS</text>
+  <text x="1168" y="36" text-anchor="end" class="mono" font-size="10.5" fill="#64748b">@{escape(USERNAME)} • SYNCED {updated}</text>
 
   {"".join(card_svg)}
 
-  <g transform="translate(36 168)">
-    <text x="0" y="10" class="mono" font-size="10.5" fill="#94a3b8" letter-spacing="1.4">LANGUAGE MIX</text>
-    <g transform="translate(130 1)">
+  <g transform="translate(32 168)">
+    <text x="0" y="10" class="mono" font-size="10.5" fill="#6ee7b7" letter-spacing="1.2">LANG_MAP:</text>
+    <g transform="translate(106 1)">
       {lang_section}
     </g>
-    <text x="1128" y="10" text-anchor="end" class="mono" font-size="10.5" fill="#34d399" letter-spacing="1.2">● AUTO-REFRESH ACTIVE</text>
+    <text x="1136" y="10" text-anchor="end" class="mono" font-size="10.5" fill="#00ff88" letter-spacing="1.1">● CRON_ACTIVE</text>
   </g>
 </svg>
 """

@@ -1,20 +1,20 @@
 <div align="center">
 
 <a href="https://syedali527.github.io/" target="_blank" rel="noopener noreferrer">
-  <img src="./assets/hero-3d.svg" width="100%" alt="Syed Ali — Full-Stack Software Developer 3D Animated Hero Banner" />
+  <img src="./assets/hero-3d.svg" width="100%" alt="Syed Ali — Developer Mode 3D Terminal & Animated Laptop Banner" />
 </a>
 
 <br />
 
 <p>
   <a href="https://syedali527.github.io/" target="_blank" rel="noopener noreferrer">
-    <img src="https://img.shields.io/badge/LIVE_3D_PORTFOLIO-syedali527.github.io-22d3ee?style=for-the-badge&logo=three.js&logoColor=white&labelColor=0b1224" alt="Live 3D Portfolio" />
+    <img src="https://img.shields.io/badge/LAUNCH_3D_WORKSTATION-syedali527.github.io-00ff88?style=for-the-badge&logo=visual-studio-code&logoColor=050807&labelColor=0a1411" alt="Live 3D Developer Workstation" />
   </a>
   <a href="https://github.com/syedali527?tab=repositories">
-    <img src="https://img.shields.io/badge/REPOSITORIES-Browse_Code-8b5cf6?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1224" alt="Repositories" />
+    <img src="https://img.shields.io/badge/SOURCE_REPOS-Browse_Code-38bdf8?style=for-the-badge&logo=github&logoColor=white&labelColor=0a1411" alt="Repositories" />
   </a>
   <a href="https://github.com/syedali527">
-    <img src="https://img.shields.io/badge/STATUS-Open_to_Collaborate-34d399?style=for-the-badge&labelColor=0b1224" alt="Open to Collaborate" />
+    <img src="https://img.shields.io/badge/STATUS-READY_TO_SHIP-fbbf24?style=for-the-badge&labelColor=0a1411" alt="Ready to Ship" />
   </a>
 </p>
 
@@ -22,56 +22,56 @@
 
 ---
 
-### `01 //` About Me
+### `01_about.ts` // `whoami`
 
 ```ts
 const developer = {
   name: "Syed Ali",
   handle: "@syedali527",
-  role: "Software Developer | Full-Stack Development",
+  mode: "Developer Mode // Full-Stack Engineering",
   focus: [
     "Modern Web Applications & Scalable APIs",
-    "Interactive 3D & Motion-Driven User Interfaces",
-    "Clean Architecture & Innovative Digital Solutions",
+    "Interactive 3D Computer & WebGL Interfaces",
+    "Clean Architecture & Automated Workflows",
   ],
-  portfolio: "https://syedali527.github.io/",
-  currently: "Shipping projects & upgrading full-stack craft",
+  workstation: "https://syedali527.github.io/",
+  status: "200 OK — open to collaborate",
 };
 ```
 
-- Building **modern full-stack web applications** with clean UX and resilient architecture.
-- Crafting **interactive 3D & animated frontends** that feel fast, responsive, and memorable.
-- Always open to collaborating on ambitious web apps, developer tools, and open-source ideas.
+- Engineering **modern full-stack web applications** with clean code and resilient backends.
+- Crafting **developer-first 3D & terminal UIs** with live WebGL scenes and interactive CLIs.
+- Automating deployments, metrics, and CI pipelines with **GitHub Actions & Pages**.
 
 ---
 
 <div align="center">
-  <img src="./assets/tech-orbit.svg" width="100%" alt="3D Orbital Tech Stack Visualizer" />
+  <img src="./assets/tech-orbit.svg" width="100%" alt="Developer Stack Circuit Bus Visualizer" />
 </div>
 
 <div align="center">
 
 **Frontend & 3D** &nbsp;•&nbsp;
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=000)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=22d3ee)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-0a1411?style=flat-square&logo=typescript&logoColor=38bdf8)
+![JavaScript](https://img.shields.io/badge/JavaScript-0a1411?style=flat-square&logo=javascript&logoColor=fbbf24)
+![React](https://img.shields.io/badge/React-0a1411?style=flat-square&logo=react&logoColor=38bdf8)
+![Next.js](https://img.shields.io/badge/Next.js-0a1411?style=flat-square&logo=next.js&logoColor=ffffff)
+![Three.js](https://img.shields.io/badge/Three.js-0a1411?style=flat-square&logo=three.js&logoColor=00ff88)
+![HTML5](https://img.shields.io/badge/HTML5-0a1411?style=flat-square&logo=html5&logoColor=f97316)
+![CSS3](https://img.shields.io/badge/CSS3-0a1411?style=flat-square&logo=css3&logoColor=38bdf8)
 
 **Backend & Data** &nbsp;•&nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-0ea5e9?style=flat-square&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-0a1411?style=flat-square&logo=node.js&logoColor=00ff88)
+![Python](https://img.shields.io/badge/Python-0a1411?style=flat-square&logo=python&logoColor=fbbf24)
+![REST API](https://img.shields.io/badge/REST_APIs-0a1411?style=flat-square&logo=fastapi&logoColor=00ff88)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0a1411?style=flat-square&logo=postgresql&logoColor=38bdf8)
+![MongoDB](https://img.shields.io/badge/MongoDB-0a1411?style=flat-square&logo=mongodb&logoColor=00ff88)
 
-**Tooling & Deployment** &nbsp;•&nbsp;
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
+**Tooling & Infra** &nbsp;•&nbsp;
+![Git](https://img.shields.io/badge/Git-0a1411?style=flat-square&logo=git&logoColor=f97316)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0a1411?style=flat-square&logo=github-actions&logoColor=38bdf8)
+![Docker](https://img.shields.io/badge/Docker-0a1411?style=flat-square&logo=docker&logoColor=38bdf8)
+![VS Code](https://img.shields.io/badge/VS_Code-0a1411?style=flat-square&logo=visual-studio-code&logoColor=38bdf8)
 
 </div>
 
@@ -79,34 +79,34 @@ const developer = {
 
 ---
 
-### `03 //` Live Telemetry
+### `03_telemetry.log` // Live Metrics
 
 <div align="center">
-  <img src="./assets/github-stats.svg" width="100%" alt="Live GitHub Stats for syedali527" />
+  <img src="./assets/github-stats.svg" width="100%" alt="Live GitHub Developer Telemetry for syedali527" />
 </div>
 
-<sub>Stats refresh automatically every day via a zero-dependency <a href="./.github/workflows/update-stats.yml">GitHub Actions workflow</a>.</sub>
+<sub>Auto-synced daily via <a href="./.github/workflows/update-stats.yml"><code>update-stats.yml</code></a> (zero external card servers).</sub>
 
 ---
 
-### `04 //` Interactive 3D Portfolio & Projects
+### `04_repos/` // Featured Projects
 
 <div align="center">
   <a href="https://syedali527.github.io/" target="_blank" rel="noopener noreferrer">
-    <img src="./assets/status-banner.svg" width="100%" alt="Launch Interactive 3D WebGL Portfolio" />
+    <img src="./assets/status-banner.svg" width="100%" alt="Launch 3D Developer Workstation Portfolio" />
   </a>
 </div>
 
 <br />
 
-| Project | Stack | Description | Link |
+| Module | Stack | Description | Link |
 | :--- | :--- | :--- | :---: |
-| **3D Developer Portfolio** | `Three.js` `WebGL` `HTML5` `CSS3` | Full-screen interactive 3D animated portfolio with scroll-driven camera choreography, glowing polyhedron sculpture, 3D tilt cards, and live GitHub repo sync. | [Live Site](https://syedali527.github.io/) · [Repo](https://github.com/syedali527/syedali527.github.io) |
-| **3D Animated GitHub Profile** | `SVG` `SMIL` `Python` `Actions` | Self-hosted perspective-projected 3D wireframe banners, orbital tech stack diagram, and automated daily telemetry card. | [Source](https://github.com/syedali527/syedali527) |
-| **Sandbox (`ali`)** | `GitHub` | Starter workspace repository for experiments and upcoming builds. | [Repo](https://github.com/syedali527/ali) |
+| **`portfolio-3d/`** | `Three.js` `WebGL` `CLI` `CSS3` | Developer-mode 3D workstation portfolio with a live code-screen 3D laptop, code-rain cube, server rack mode, interactive terminal shell, and live GitHub repo sync. | [Live](https://syedali527.github.io/) · [Repo](https://github.com/syedali527/syedali527.github.io) |
+| **`syedali527/`** | `SVG` `SMIL` `Python` `Actions` | Self-hosted animated developer terminal profile with isometric 3D computer art, PCB stack visualizer, and daily telemetry cron. | [Source](https://github.com/syedali527/syedali527) |
+| **`ali/`** | `GitHub` | Starter workspace repository for experiments and upcoming builds. | [Repo](https://github.com/syedali527/ali) |
 
 ---
 
 <div align="center">
-  <img src="./assets/footer-wave.svg" width="100%" alt="Animated Cyber Horizon Footer" />
+  <img src="./assets/footer-wave.svg" width="100%" alt="Developer Signal Oscilloscope Footer" />
 </div>
